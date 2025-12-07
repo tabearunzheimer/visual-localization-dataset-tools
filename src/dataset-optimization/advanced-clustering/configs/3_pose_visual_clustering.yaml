@@ -1,0 +1,15 @@
+# Configuration for pose-visual hybrid sampling
+
+data_folder: "/your/dataset/path/transformed"
+output_folder: "/your/dataset/path/hybrid_diverse_03"
+feature_cache_path: "features_cache.pkl"
+
+# The number of desired images in the final dataset
+n_clusters: 3000
+
+# Weight for the pose component (position + orientation).
+# Visual component weight will be (1.0 - pose_weight).
+# 0.5 = equal importance. 0.7 = pose is more important.
+pose_weight: 0.3
+
+seed: 42

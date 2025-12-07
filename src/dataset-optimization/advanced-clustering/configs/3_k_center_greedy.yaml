@@ -1,0 +1,11 @@
+# Configuration for k-Center Greedy sampling
+
+data_folder: "/your/dataset/path/transformed"
+output_folder: "/your/dataset/path/coreset"
+feature_cache_path: "features_cache.pkl"
+
+# The total number of images you want in the final dataset
+num_samples: 3000
+
+# Seed for reproducibility of the initial random selection
+seed: 42

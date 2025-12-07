@@ -1,0 +1,17 @@
+# Configuration for visual diversity sampling
+
+# Path to your original, full dataset
+data_folder: "/your/dataset/path/transformed" 
+
+# Where to save the new, smaller dataset
+output_folder: "/your/dataset/path/visual_diverse"
+
+# Path to save/load the computed image features.
+# Using a cache avoids re-computing features every time you run the script.
+feature_cache_path: "features_cache.pkl"
+
+# The number of desired images in the final dataset (number of clusters)
+n_clusters: 3000
+
+# Seed for reproducibility of the clustering
+seed: 42

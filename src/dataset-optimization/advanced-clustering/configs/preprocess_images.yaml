@@ -1,0 +1,10 @@
+# Configuration for pre-resizing the image dataset
+
+# Path to your original, full-resolution dataset
+source_folder: "/your/dataset/path/transformed"
+
+# Where to save the new, resized dataset
+destination_folder: "/your/dataset/path/transformed_256"
+
+# The target square dimension for the images (e.g., 256 for 256x256)
+image_size: 256

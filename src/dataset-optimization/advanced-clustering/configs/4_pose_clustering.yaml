@@ -1,0 +1,13 @@
+# Configuration for pure pose clustering sampling
+
+# Path to your original, full dataset
+data_folder: "/your/dataset/path/transformed" 
+
+# Where to save the new, smaller dataset
+output_folder: "/your/dataset/path/pose_diverse_4000" 
+
+# The number of desired images in the final dataset (number of clusters)
+n_clusters: 4000
+
+# Seed for reproducibility of the clustering
+seed: 42
